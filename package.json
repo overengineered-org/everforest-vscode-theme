@@ -586,7 +586,7 @@
     "@types/node": "^24.13.3",
     "@types/vscode": "1.95.0",
     "@vscode/test-electron": "^3.1.0",
-    "@vscode/vsce": "^3.9.2",
+    "@vscode/vsce": "^4.1.1",
     "conventional-changelog-conventionalcommits": "10.4.0",
     "conventional-recommended-bump": "12.1.0",
     "js-yaml": "4.3.2",
